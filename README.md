@@ -18,6 +18,7 @@ Rather than just collecting solutions, my goal is to understand the logic, explo
 - Explore optimized approaches to coding problems.
 - Maintain consistency through daily practice.
 
+
 ## 📂 Repository Structure
 
 The repository is organized topic-wise to make solutions easier to navigate.
