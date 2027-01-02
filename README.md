@@ -1,5 +1,6 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4B6CB7&height=220&section=header&text=Daily%20LeetCode%20Practice&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Think.%20Code.%20Optimize.%20Repeat.&descAlignY=58&descSize=17)
 
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=One+problem+at+a+time.;Building+stronger+problem-solving+skills.;Learning+DSA+with+Python.;Consistency+is+the+real+superpower." alt="Typing SVG" />
 </p>
@@ -122,7 +123,6 @@ My problem-solving workflow:
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=sayantanimandal07-pixel&theme=tokyonight&hide_border=true" />
 </p>
-
 ---
 
 ## 🛠️ My Coding Toolkit
